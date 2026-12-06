@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Secrets & personal context
+.env
+.env.*
+!.env.example
+context/categorization.md
+context/accounts.md
+
+# Actual Budget local sync cache & schema snapshots
+actual-data/
+.cache/
+
+# Financial statements, staged batches, and processed invoices
+invoices/inbox/*
+!invoices/inbox/.gitkeep
+invoices/staged/*
+!invoices/staged/.gitkeep
+invoices/processed/*
+!invoices/processed/.gitkeep
+
+# OS & editor junk
+.DS_Store
+*.log

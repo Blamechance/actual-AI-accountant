@@ -1,0 +1,23 @@
+{
+  "name": "actual-budget-ai-accountant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Vendor- and model-agnostic AI accountant workflow for Actual Budget",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "actual": "node scripts/actual.mjs",
+    "sync-schema": "node scripts/sync-schema.mjs",
+    "parse-ofx": "node scripts/parse-ofx.mjs",
+    "preview-batch": "node scripts/preview-batch.mjs",
+    "commit-batch": "node scripts/commit-batch.mjs",
+    "query": "node scripts/query.mjs"
+  },
+  "dependencies": {
+    "@actual-app/api": "^26.12.0",
+    "@actual-app/cli": "latest"
+  }
+}
